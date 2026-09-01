@@ -1,8 +1,14 @@
-function App() {
+import EventActive from "./components/EventActive";
+import Gallery from "./components/Gallery";
+import Gallery2 from "./components/Gallery2";
+import Toolbar from "./components/Toolbar";
 
+function App() {
   return (
     <div>
-      hello
+      <Gallery2 />
+      <hr />
+      <Gallery2/>
    </div>
   )
 }
